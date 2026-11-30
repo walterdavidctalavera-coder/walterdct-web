@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Entrena Élite (199 €/mes) | WALTERDCT</title>
+    <meta name="description" content="Plan presencial completo Entrena Élite por 50 €/mes en Madrid con WALTERDCT. Acompañamiento donde lo necesites, sesiones ilimitadas y seguimiento integral.">
+
+    <!-- Fuentes Cinzel y Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Montserrat:wght@300;400;600&amp;display=swap" rel="stylesheet">
+    <!-- 1. Bootstrap CSS (siempre primero) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 2. Hoja de estilos propia -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Cabecera unificada con hamburguesa de Bootstrap -->
+    <header class="cabecera navbar navbar-expand-lg navbar-dark">
+        <div class="cabecera-contenedor">
+            <a href="index.html" class="logo">WalterDCT</a>
+
+            <button class="navbar-toggler btn-hamburguesa" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse menu-colapsable" id="menuNavegacion">
+                <div class="menu-contenido">
+                    <nav class="menu-principal">
+                        <ul>
+                            <li><a href="index.html#concepto">Concepto</a></li>
+                            <li><a href="index.html#programas">Servicio</a></li>
+                            <li><a href="index.html#metodos">Métodos</a></li>
+                        </ul>
+                    </nav>
+
+                    <a href="contacto.html" class="btn-acceso">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <div class="detalle-grid">
+            <div class="zona-volver">
+                <a href="index.html#programas" class="enlace-volver">&larr; Volver a todos los planes</a>
+            </div>
+
+            <aside class="zona-galeria">
+                <figure class="foto-detalle">
+                    <img src="img/detalle-tableta.jpg" alt="Planificación integral y seguimiento presencial Élite en Madrid">
+                    <figcaption>Seguimiento integral adaptado a tus metas y ritmo de vida.</figcaption>
+                </figure>
+
+                <figure class="foto-detalle">
+                    <img src="img/detalle-mancuerna.jpg" alt="Entrenamiento personal presencial donde lo requieras en Madrid">
+                    <figcaption>Acompañamiento presencial donde entrenes: casa, parque o gimnasio.</figcaption>
+                </figure>
+            </aside>
+
+            <section class="zona-ficha">
+                <h1>PLAN ENTRENA ÉLITE</h1>
+                <p class="precio-servicio">199 € / mes · Cobertura presencial completa</p>
+                <p class="descripcion-servicio">
+                    Mi nivel más alto de compromiso contigo. Me desplazo donde necesites entrenar en Madrid y
+                    te acompaño en cada sesión para que solo tengas que concentrarte en ejecutar y avanzar.
+                </p>
+
+                <h2>QUÉ INCLUYE:</h2>
+                <ul class="lista-incluye">
+                    <li>Acompañamiento presencial donde sea requerido</li>
+                    <li>Sesiones personales ilimitadas según tu plan</li>
+                    <li>Evaluación biomecánica y seguimiento continuo</li>
+                    <li>Planificación completa orientada a resultados garantizados</li>
+                </ul>
+            </section>
+
+            <section id="formulario-reserva" class="zona-formulario">
+                <h2 class="titulo-configurador">SOLICITA TU PLAN ÉLITE</h2>
+
+                <form action="https://api.web3forms.com/submit" method="POST" autocomplete="on" class="form-reserva">
+                    <input type="hidden" name="access_key" value="b2418014-357a-492a-b5cd-edbe4838417d">
+                    <input type="hidden" name="from_name" value="WALTERDCT Web">
+                    <input type="hidden" name="subject" value="Nueva solicitud: Plan Entrena Élite (50 €)">
+                    <input type="hidden" name="plan_elegido" value="Entrena Élite - 199 €/mes">
+                    <input type="hidden" name="redirect" value="https://walterdct.com/gracias.html">
+                    <input type="checkbox" name="botcheck" class="campo-oculto">
+                
+
+                    <!-- Paso 1: ubicación presencial -->
+                    <fieldset class="grupo-config">
+                        <legend>1. ¿DÓNDE PREFIERES ENTRENAR EN MADRID?</legend>
+                        <div class="opciones-flex">
+                            <div class="opcion-radio">
+                                <input type="radio" id="elite-domicilio" name="ubicacion_entreno" value="domicilio_o_urbanizacion" checked>
+                                <label for="elite-domicilio">Domicilio / urbanización</label>
+                            </div>
+                            <div class="opcion-radio">
+                                <input type="radio" id="elite-parque" name="ubicacion_entreno" value="parque_aire_libre">
+                                <label for="elite-parque">Parque / aire libre</label>
+                            </div>
+                            <div class="opcion-radio">
+                                <input type="radio" id="elite-gym" name="ubicacion_entreno" value="gimnasio_habitual">
+                                <label for="elite-gym">Mi gimnasio habitual</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Paso 2: frecuencia semanal deseada -->
+                    <fieldset class="grupo-config">
+                        <legend>2. ¿CUÁNTOS DÍAS A LA SEMANA QUIERES ENTRENAR?</legend>
+                        <div class="selector-botones">
+                            <input type="radio" id="dias-3" name="frecuencia_semanal" value="3_dias" checked>
+                            <label for="dias-3">3 días / sem</label>
+
+                            <input type="radio" id="dias-4" name="frecuencia_semanal" value="4_dias">
+                            <label for="dias-4">4 días / sem</label>
+
+                            <input type="radio" id="dias-5" name="frecuencia_semanal" value="5_o_mas_dias">
+                            <label for="dias-5">5+ días / sem</label>
+
+                            <input type="radio" id="dias-definir" name="frecuencia_semanal" value="por_definir">
+                            <label for="dias-definir">A definir juntos</label>
+                        </div>
+                    </fieldset>
+
+                    <!-- Paso 3: datos de contacto + zona de Madrid -->
+                    <fieldset class="grupo-config">
+                        <legend>3. TUS DATOS PARA COORDINAR LA VALORACIÓN:</legend>
+                        <div class="datos-grid">
+                            <div class="campo-dato">
+                                <label for="elite-nombre">Nombre completo:</label>
+                                <input type="text" id="elite-nombre" name="cliente_nombre" placeholder="Ej. Miguel Torres" required>
+                            </div>
+                            <div class="campo-dato">
+                                <label for="elite-email">Correo electrónico:</label>
+                                <input type="email" id="elite-email" name="cliente_email" placeholder="nombre@gmail.com" required>
+                            </div>
+                            <div class="campo-dato">
+                                <label for="elite-telefono">WhatsApp / Teléfono:</label>
+                                <input type="tel" id="elite-telefono" name="cliente_telefono" placeholder="Ej. +34 600 000 000" required>
+                            </div>
+                            <div class="campo-dato">
+                                <label for="elite-zona">Barrio o zona de Madrid:</label>
+                                <input type="text" id="elite-zona" name="zona_madrid" placeholder="Ej. Chamberí, Tetuán, Retiro..." required>
+                            </div>
+                        </div>
+
+                        <div class="campo-check">
+                            <input type="checkbox" id="elite-privacidad" name="acepta_privacidad" value="si" required>
+                            <label for="elite-privacidad">Acepto que WALTERDCT use mis datos para contactarme y organizar mis sesiones.</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="barra-total-flex">
+                        <p class="texto-total">TOTAL: <strong>199 € / mes</strong></p>
+                        <button type="submit" class="btn-reservar">SOLICITAR PLAN ÉLITE</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+
+        <section class="zona-faq">
+            <h2>PREGUNTAS FRECUENTES</h2>
+
+            <div class="faq-acordeon">
+                <details class="faq-item">
+                    <summary>¿Cómo funcionan las sesiones presenciales ilimitadas?</summary>
+                    <p>Planificamos juntos las sesiones semanales que tu cuerpo y tu objetivo necesitan (habitualmente entre 3 y 5 días) para progresar de forma segura y evitar el sobreentrenamiento.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿En qué zonas de Madrid realizas el acompañamiento presencial?</summary>
+                    <p>Trabajo en Madrid capital y zonas bien comunicadas en transporte público. Indica tu barrio en el formulario y confirmamos disponibilidad de desplazamiento en el primer contacto.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿Qué significa "resultados garantizados"?</summary>
+                    <p>Medimos tus marcas, postura y composición desde el día 1. Si cumples el plan acordado y revisamos tus ajustes semana a semana, garantizo progreso medible en fuerza, resistencia y estética.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿Puedo entrenar al aire libre si no estoy apuntado a un gimnasio?</summary>
+                    <p>Totalmente. Podemos entrenar en tu casa, en parques con zonas de calistenia o combinando material portátil sin que tengas que pagar una cuota extra de gimnasio.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿Existe compromiso de permanencia?</summary>
+                    <p>No. La cuota es mensual (50 €/mes) y puedes darte de baja o cambiar al plan Pro o Fácil cuando quieras.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página unificado -->
+    <footer class="pie-pagina">
+        <div class="pie-flex">
+            <p class="pie-marca">WALTERDCT</p>
+            <p>&copy; 2026 WalterDCT · Madrid. Todos los derechos reservados.</p>
+            <a href="#" class="volver-arriba">&uarr; Volver arriba</a>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS para la hamburguesa en móvil -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

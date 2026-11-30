@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WALTERDCT | Entrenamiento Personal Online y en Madrid</title>
+    <!-- Carga de fuentes Cinzel y Montserrat desde Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Montserrat:wght@300;400;600&amp;display=swap" rel="stylesheet">
+    <!-- 1. Bootstrap CSS (siempre primero) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 2. Tu hoja de estilos propia (va después para mandar sobre Bootstrap) -->
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="description" content="Entrena donde quieras sin pisar el gimnasio. Planes de entrenamiento personal online y sesiones presenciales en Madrid con WALTERDCT.">
+</head>
+<body>
+    <header class="cabecera navbar navbar-expand-lg navbar-dark">
+        <div class="cabecera-contenedor">
+            <!-- Bloque 1: logotipo enlazado al inicio -->
+            <a href="index.html" class="logo">WalterDCT</a>
+
+            <!-- Botón hamburguesa (visible por debajo de 992px) -->
+            <button class="navbar-toggler btn-hamburguesa" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Bloque colapsable: menú vertical en móvil / fila horizontal en escritorio -->
+            <div class="collapse navbar-collapse menu-colapsable" id="menuNavegacion">
+                <div class="menu-contenido">
+                    <nav class="menu-principal">
+                        <ul>
+                            <li><a href="#concepto">Concepto</a></li>
+                            <li><a href="#programas">Servicio</a></li>
+                            <li><a href="#metodos">Métodos</a></li>
+                        </ul>
+                    </nav>
+
+                    <a href="contacto.html" class="btn-acceso">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección 1: zona principal -->
+        <section class="hero">
+            <div class="hero-contenido">
+                <h1>ENTRENAMIENTO PERSONAL PROFESIONAL</h1>
+                <p class="hero-subtitulo">Ejercicio y salud sin depender del lugar, el tiempo o el dinero.</p>
+                <!-- Enlace ancla hacia la sección de programas -->
+                <a href="#programas" class="btn-hero">EMPIEZA HOY</a>
+            </div>
+        </section>
+
+        <!-- Sección 2: CONCEPTO (enlazada desde #concepto) -->
+        <section id="concepto" class="seccion-concepto">
+            <h2>EL CONCEPTO</h2>
+            <p class="texto-intro">
+                Diseñado para perfiles exigentes que valoran su tiempo y su salud,
+                sin esperas y con un seguimiento basado en la ciencia del ejercicio.
+            </p>
+
+            <!-- Contenedor Flexbox para los 3 pilares de valor -->
+            <div class="pilares-flex">
+                <article class="pilar">
+                    <h3>Fácil y adaptable</h3>
+                    <p>Planes de entrenamiento adaptados individualmente para que esta vez puedas progresar sin excusas.</p>
+                </article>
+                <article class="pilar">
+                    <h3>Donde quieras</h3>
+                    <p>Desde tu casa, en el parque o en tu gimnasio: puedes tener tu entrenador personal al precio de una suscripción de Spotify.</p>
+                </article>
+                <article class="pilar">
+                    <h3>Logra tus objetivos</h3>
+                    <p>Protocolos eficientes de 60 minutos adaptados a agendas ocupadas, aprovechando al máximo cada minuto.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección 3: PROGRAMAS Y MEMBRESÍAS (enlazada desde #programas) -->
+        <section id="programas" class="seccion-programas">
+            <h2>PROGRAMAS Y MEMBRESÍAS</h2>
+
+            <!-- Contenedor Flexbox: 1 columna en móvil / 3 tarjetas en fila desde 768px -->
+            <div class="catalogo-flex">
+
+                <!-- Tarjeta 1: plan más accesible -->
+                <article class="tarjeta-programa">
+                    <h3>ENTRENA FÁCIL</h3>
+                    <p class="precio-programa">10 € <span>/ mes</span></p>
+                    <ul class="lista-beneficios">
+                        <li>Diagnóstico biomecánico</li>
+                        <li>Corrección postural y análisis de movilidad</li>
+                        <li>Programa técnico individual</li>
+                    </ul>
+                    <a href="entrena-facil.html" class="btn-detalles">Ver detalles</a>
+                </article>
+
+                <!-- Tarjeta 2: plan destacado (borde burgundy en CSS) -->
+                <article class="tarjeta-programa tarjeta-vip">
+                    <h3>ENTRENA PRO</h3>
+                    <p class="precio-programa">20 € <span>/ mes</span></p>
+                    <ul class="lista-beneficios">
+                        <li>Todo lo que incluye el plan anterior</li>
+                        <li>1 sesión 1:1 cualquier día de la semana</li>
+                        <li>Admisión limitada a 7 clientes</li>
+                    </ul>
+                    <a href="entrena-pro.html" class="btn-detalles btn-vip">Ver detalles</a>
+                </article>
+
+                <!-- Tarjeta 3: plan presencial completo -->
+                <article class="tarjeta-programa">
+                    <h3>ENTRENA ÉLITE</h3>
+                    <p class="precio-programa">199 € <span>/ mes</span></p>
+                    <ul class="lista-beneficios">
+                        <li>Acompañamiento presencial donde sea requerido</li>
+                        <li>Sesiones personales ilimitadas</li>
+                        <li>Resultados garantizados</li>
+                    </ul>
+                    <a href="entrena-elite.html" class="btn-detalles">Ver detalles</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sección 4: MÉTODOS (enlazada desde #metodos) -->
+        <section id="metodos" class="seccion-metodos">
+            <h2>NUESTRA METODOLOGÍA</h2>
+
+            <!-- Contenedor Flexbox: foto y pasos apilados en móvil / lado a lado desde 768px -->
+            <div class="metodos-flex">
+                <figure class="metodo-imagen">
+                    <img src="img/tableta-principal.jpg" alt="Valoración biomecánica y planificación de entrenamiento en WALTERDCT">
+                    <figcaption>Análisis técnico y profesionalismo a tu alcance.</figcaption>
+                </figure>
+
+                <div class="metodo-pasos">
+                    <article class="paso">
+                        <h3>01. Diagnóstico Inicial</h3>
+                        <p>Evaluamos rangos articulares, postura y asimetrías musculares para partir de datos objetivos.</p>
+                    </article>
+                    <article class="paso">
+                        <h3>02. Arquitectura de Fuerza</h3>
+                        <p>Diseñamos un protocolo progresivo a medida para potenciar tus resultados.</p>
+                    </article>
+                    <article class="paso">
+                        <h3>03. Seguimiento Continuo</h3>
+                        <p>Ajustamos cargas, movilidad y recuperación semana a semana.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 5: SOBRE MÍ (enlazada desde el botón flotante #sobre-mi) -->
+        <section id="sobre-mi" class="seccion-sobre-mi">
+            <div class="sobre-mi-flex">
+                <!-- Columna izquierda: fotografía personal + tarjeta ISSA debajo -->
+                <div class="sobre-mi-visual">
+                    <!-- Carrusel de Bootstrap con tus 4 facetas -->
+                    <div id="carruselSobreMi" class="carousel slide carousel-fade sobre-mi-carrusel" data-bs-ride="carousel" data-bs-interval="4500">
+
+                        <!-- Indicadores inferiores (4 rayitas) -->
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carruselSobreMi" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Retrato profesional"></button>
+                            <button type="button" data-bs-target="#carruselSobreMi" data-bs-slide-to="1" aria-label="Competición Men's Physique"></button>
+                            <button type="button" data-bs-target="#carruselSobreMi" data-bs-slide-to="2" aria-label="Calistenia"></button>
+                            <button type="button" data-bs-target="#carruselSobreMi" data-bs-slide-to="3" aria-label="Running"></button>
+                        </div>
+
+                        <!-- Las 4 diapositivas -->
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="img/certification-imag.jpg" alt="Walter DCT, entrenador personal certificado por ISSA">
+                                <div class="carrusel-etiqueta">Walter DCT · Entrenador personal certificado ISSA</div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="img/men-phy-imag.jpg" alt="Walter DCT compitiendo en Men's Physique amateur">
+                                <div class="carrusel-etiqueta">Atleta Men's Physique amateur · Disciplina y estética</div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="img/cali-imag.jpg" alt="Walter DCT entrenando calistenia">
+                                <div class="carrusel-etiqueta">Calistenia · Control corporal sin depender de máquinas</div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="img/running-image.jpg" alt="Walter DCT en carrera de running">
+                                <div class="carrusel-etiqueta">Running y resistencia · Salud y rendimiento real</div>
+                            </div>
+                        </div>
+
+                        <!-- Flechas izquierda / derecha -->
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carruselSobreMi" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Anterior</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carruselSobreMi" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Siguiente</span>
+                        </button>
+                    </div>
+
+                    <!-- Bloque de certificación ISSA CPT -->
+                    <div class="credencial-issa">
+                        <div class="issa-logo-caja">
+                            <img src="img/logo-isa.png" alt="Logotipo oficial de ISSA Certified Personal Trainer">
+                        </div>
+                        <div class="issa-texto">
+                            <h4>Certificación ISSA — CPT</h4>
+                            <p>
+                                Acreditación internacional de la <em>International Sports Sciences Association</em> en anatomía aplicada, biomecánica, fisiología del ejercicio, programación de fuerza y prevención de lesiones.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna derecha: título alineado a la izquierda + historia -->
+                <div class="sobre-mi-contenido">
+                    <h2>SOBRE MÍ</h2>
+                    <h3>De los recursos mínimos al entrenamiento profesional</h3>
+                    <p>
+                        Llevo <strong>10 años de experiencia</strong> entrenando y perfeccionando mi disciplina como atleta
+                        <strong>Men's Physique amateur</strong>. Mi pasión por el deporte nació desde muy temprana edad:
+                        comencé en la <strong>calistenia</strong>, pasé por la exigencia del <strong>triatlón</strong> y
+                        encontré en el <strong>running</strong> otra forma de superación constante.
+                    </p>
+                    <p>
+                        Hoy mi objetivo es transmitir esa pasión de una manera accesible para cualquier persona que, igual que
+                        yo cuando empecé, cuente con recursos mínimos y una agenda llena de responsabilidades. Me siento
+                        profundamente agradecido de haberme aferrado siempre al entrenamiento, porque me ha dado salud,
+                        energía y calidad de vida.
+                    </p>
+                    <p>
+                        Pongo toda esa trayectoria a tu disposición con un enfoque directo, práctico y sin tecnicismos innecesarios, centrado en cuatro pilares:
+                    </p>
+
+                    <!-- Cuadrícula de especialidades (1 columna en móvil / 2x2 en escritorio) -->
+                    <div class="sobre-mi-skills">
+                        <div class="skill-item">
+                            <h4>Fuerza e Hipertrofia</h4>
+                            <p>Ganancia muscular, estética y técnica segura con pesas o en casa.</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Calistenia y Control</h4>
+                            <p>Progresiones con tu propio peso sin depender de un gimnasio.</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Running y Resistencia</h4>
+                            <p>Planificación de cardio y fondo adaptada a tu nivel real.</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Movilidad y Postura</h4>
+                            <p>Prevención de lesiones y hábitos sostenibles para entrenar sin dolor.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Botón sutil flotante a la derecha que aparece al hacer scroll -->
+    <a href="#sobre-mi" id="btnSobreMi" class="btn-flotante-sobre-mi">Sobre mí</a>
+
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+        <div class="pie-flex">
+            <p class="pie-marca">WALTERDCT</p>
+            <p>&copy; 2026 WalterDCT · Madrid. Todos los derechos reservados.</p>
+            <a href="#" class="volver-arriba">↑ Volver arriba</a>
+        </div>
+    </footer>
+    <!-- JavaScript de Bootstrap (necesario para que el carrusel y futuros componentes funcionen) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- Script ligero: botón "Sobre mí" + cierre automático del menú móvil -->
+    <script>
+        const btnSobreMi = document.getElementById("btnSobreMi");
+        const seccionSobreMi = document.getElementById("sobre-mi");
+
+        window.addEventListener("scroll", () => {
+            const distanciaSobreMi = seccionSobreMi.getBoundingClientRect().top;
+            const yaEnSobreMi = distanciaSobreMi < window.innerHeight - 120;
+
+            if (window.scrollY > 220 && !yaEnSobreMi) {
+                btnSobreMi.classList.add("visible");
+            } else {
+                btnSobreMi.classList.remove("visible");
+            }
+        });
+
+        const enlacesMenu = document.querySelectorAll("#menuNavegacion a");
+        const menuColapsable = document.getElementById("menuNavegacion");
+
+        enlacesMenu.forEach((enlace) => {
+            enlace.addEventListener("click", () => {
+                if (menuColapsable.classList.contains("show")) {
+                    bootstrap.Collapse.getOrCreateInstance(menuColapsable).hide();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

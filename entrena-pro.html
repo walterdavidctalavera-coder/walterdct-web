@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Entrena Pro (20 €/mes) | WALTERDCT</title>
+    <meta name="description" content="Plan Entrena Pro por 20 €/mes con WALTERDCT. Incluye diagnóstico biomecánico, programa individual y 1 sesión 1:1 semanal. Plazas limitadas a 7 clientes.">
+
+    <!-- Fuentes Cinzel y Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Montserrat:wght@300;400;600&amp;display=swap" rel="stylesheet">
+    <!-- 1. Bootstrap CSS (siempre primero) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 2. Hoja de estilos propia -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Cabecera unificada con hamburguesa de Bootstrap -->
+    <header class="cabecera navbar navbar-expand-lg navbar-dark">
+        <div class="cabecera-contenedor">
+            <a href="index.html" class="logo">WalterDCT</a>
+
+            <button class="navbar-toggler btn-hamburguesa" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse menu-colapsable" id="menuNavegacion">
+                <div class="menu-contenido">
+                    <nav class="menu-principal">
+                        <ul>
+                            <li><a href="index.html#concepto">Concepto</a></li>
+                            <li><a href="index.html#programas">Servicio</a></li>
+                            <li><a href="index.html#metodos">Métodos</a></li>
+                        </ul>
+                    </nav>
+
+                    <a href="contacto.html" class="btn-acceso">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <div class="detalle-grid">
+            <div class="zona-volver">
+                <a href="index.html#programas" class="enlace-volver">&larr; Volver a todos los planes</a>
+            </div>
+
+            <aside class="zona-galeria">
+                <figure class="foto-detalle">
+                    <img src="img/detalle-tableta.jpg" alt="Seguimiento semanal y ajustes técnicos en el plan Entrena Pro">
+                    <figcaption>Seguimiento cercano y corrección técnica cada semana.</figcaption>
+                </figure>
+
+                <figure class="foto-detalle">
+                    <img src="img/detalle-mancuerna.jpg" alt="Sesión 1:1 personalizada con WALTERDCT">
+                    <figcaption>1 sesión individual a la semana adaptada a tu horario.</figcaption>
+                </figure>
+            </aside>
+
+            <section class="zona-ficha">
+                <h1>PLAN ENTRENA PRO</h1>
+                <p class="precio-servicio">20 € / mes · Admisión limitada a 7 clientes</p>
+                <p class="descripcion-servicio">
+                    El equilibrio ideal entre autonomía y acompañamiento directo. Además de tu plan completo,
+                    entrenamos juntos 1 vez por semana para pulir tu técnica, ajustar cargas y asegurar tu progreso.
+                </p>
+
+                <h2>QUÉ INCLUYE:</h2>
+                <ul class="lista-incluye">
+                    <li>Todo lo incluido en el plan Entrena Fácil</li>
+                    <li>1 sesión 1:1 cualquier día de la semana</li>
+                    <li>Corrección técnica en directo y ajustes semanales</li>
+                    <li>Admisión limitada a 7 clientes activos</li>
+                </ul>
+            </section>
+
+            <section id="formulario-reserva" class="zona-formulario">
+                <h2 class="titulo-configurador">RESERVA TU PLAZA PRO</h2>
+
+                <form action="https://api.web3forms.com/submit" method="POST" autocomplete="on" class="form-reserva">
+                    <input type="hidden" name="access_key" value="b2418014-357a-492a-b5cd-edbe4838417d">
+                    <input type="hidden" name="from_name" value="WALTERDCT Web">
+                    <input type="hidden" name="subject" value="Nueva solicitud: Plan Entrena Pro (20 €)">
+                    <input type="hidden" name="plan_elegido" value="Entrena pro - 20 €/mes">
+                    <input type="hidden" name="redirect" value="https://walterdct.com/gracias.html">
+                    <input type="checkbox" name="botcheck" class="campo-oculto">
+                    
+
+                    <!-- Paso 1: modalidad de la sesión 1:1 -->
+                    <fieldset class="grupo-config">
+                        <legend>1. ¿CÓMO PREFIERES TU SESIÓN 1:1 SEMANAL?</legend>
+                        <div class="opciones-flex">
+                            <div class="opcion-radio">
+                                <input type="radio" id="pro-online" name="modalidad_sesion" value="online_videollamada" checked>
+                                <label for="pro-online">Online (videollamada en directo)</label>
+                            </div>
+                            <div class="opcion-radio">
+                                <input type="radio" id="pro-presencial" name="modalidad_sesion" value="presencial_madrid">
+                                <label for="pro-presencial">Presencial en Madrid</label>
+                            </div>
+                            <div class="opcion-radio">
+                                <input type="radio" id="pro-hibrido" name="modalidad_sesion" value="hibrido">
+                                <label for="pro-hibrido">Combinar según la semana</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Paso 2: disponibilidad preferida -->
+                    <fieldset class="grupo-config">
+                        <legend>2. ¿QUÉ FRANJA HORARIA TE VIENE MEJOR?</legend>
+                        <div class="selector-botones">
+                            <input type="radio" id="franja-tarde" name="franja_horaria" value="tardes_entre_semana" checked>
+                            <label for="franja-tarde">Tardes (L–V)</label>
+
+                            <input type="radio" id="franja-finde-m" name="franja_horaria" value="finde_manana">
+                            <label for="franja-finde-m">Fines de semana (mañana)</label>
+
+                            <input type="radio" id="franja-finde-t" name="franja_horaria" value="finde_tarde">
+                            <label for="franja-finde-t">Fines de semana (tarde)</label>
+
+                            <input type="radio" id="franja-flex" name="franja_horaria" value="horario_flexible">
+                            <label for="franja-flex">Horario flexible</label>
+                        </div>
+                    </fieldset>
+
+                    <!-- Paso 3: datos de contacto -->
+                    <fieldset class="grupo-config">
+                        <legend>3. TUS DATOS PARA CONFIRMAR DISPONIBILIDAD:</legend>
+                        <div class="datos-grid">
+                            <div class="campo-dato">
+                                <label for="pro-nombre">Nombre completo:</label>
+                                <input type="text" id="pro-nombre" name="cliente_nombre" placeholder="Ej. Laura Gómez" required>
+                            </div>
+                            <div class="campo-dato">
+                                <label for="pro-email">Correo electrónico:</label>
+                                <input type="email" id="pro-email" name="cliente_email" placeholder="nombre@gmail.com" required>
+                            </div>
+                            <div class="campo-dato campo-ancho">
+                                <label for="pro-telefono">WhatsApp / Teléfono (para coordinar tu primera sesión):</label>
+                                <input type="tel" id="pro-telefono" name="cliente_telefono" placeholder="Ej. +34 600 000 000" required>
+                            </div>
+                        </div>
+
+                        <div class="campo-check">
+                            <input type="checkbox" id="pro-privacidad" name="acepta_privacidad" value="si" required>
+                            <label for="pro-privacidad">Acepto que WALTERDCT use mis datos para contactarme y gestionar mi plaza.</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="barra-total-flex">
+                        <p class="texto-total">TOTAL: <strong>20 € / mes</strong></p>
+                        <button type="submit" class="btn-reservar">SOLICITAR PLAZA PRO</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+
+        <section class="zona-faq">
+            <h2>PREGUNTAS FRECUENTES</h2>
+
+            <div class="faq-acordeon">
+                <details class="faq-item">
+                    <summary>¿Por qué el plan Pro está limitado a 7 clientes?</summary>
+                    <p>Para garantizar atención real en cada sesión 1:1 y revisar tu evolución semana a semana sin saturar horarios ni bajar la calidad del seguimiento.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿Cómo elegimos el día de mi sesión semanal 1:1?</summary>
+                    <p>Puedes agendarla cualquier día de la semana según tu disponibilidad. Si una semana te surge un imprevisto, la movemos avisando con al menos 12 horas de antelación.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿La sesión 1:1 puede ser online o presencial?</summary>
+                    <p>Sí. Podemos hacerla por videollamada desde donde estés o presencialmente en Madrid (parque, gimnasio o domicilio, según acordemos).</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿Hay permanencia o matrícula?</summary>
+                    <p>Ninguna. Es una suscripción mensual de 20 € que puedes pausar o cancelar antes del siguiente ciclo sin penalización.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿Qué ocurre justo después de enviar mi solicitud?</summary>
+                    <p>Te escribo en menos de 24 horas para confirmar plaza, enviarte tu enlace de pago seguro (Stripe) y fijar la fecha de tu primera sesión de diagnóstico.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página unificado -->
+    <footer class="pie-pagina">
+        <div class="pie-flex">
+            <p class="pie-marca">WALTERDCT</p>
+            <p>&copy; 2026 WalterDCT · Madrid. Todos los derechos reservados.</p>
+            <a href="#" class="volver-arriba">&uarr; Volver arriba</a>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS para la hamburguesa en móvil -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
