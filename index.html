@@ -16,22 +16,26 @@
 <body>
     <header class="cabecera navbar navbar-expand-lg navbar-dark">
         <div class="cabecera-contenedor">
-            <!-- Bloque 1: logotipo enlazado al inicio -->
-            <a href="index.html" class="logo">WalterDCT</a>
+            <div class="marca-idioma">
+                <a href="index.html" class="logo">WALTERDCT</a>
+                <a href="en/index.html" class="btn-idioma" aria-label="Switch language to English">
+                    <span class="idioma-activo">ES</span>
+                    <span class="idioma-separador">|</span>
+                    <span class="idioma-inactivo">EN</span>
+                </a>
+            </div>
 
-            <!-- Botón hamburguesa (visible por debajo de 992px) -->
-            <button class="navbar-toggler btn-hamburguesa" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Abrir menú de navegación">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <!-- Bloque colapsable: menú vertical en móvil / fila horizontal en escritorio -->
+        <button class="navbar-toggler btn-hamburguesa" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Abrir menú de navegación">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- El resto de tu menú sigue exactamente igual -->
             <div class="collapse navbar-collapse menu-colapsable" id="menuNavegacion">
                 <div class="menu-contenido">
                     <nav class="menu-principal">
                         <ul>
-                            <li><a href="#concepto">Concepto</a></li>
-                            <li><a href="#programas">Servicio</a></li>
-                            <li><a href="#metodos">Métodos</a></li>
+                            <li><a href="index.html#concepto">Concepto</a></li>
+                            <li><a href="index.html#programas">Servicio</a></li>
+                            <li><a href="index.html#metodos">Métodos</a></li>
                         </ul>
                     </nav>
 

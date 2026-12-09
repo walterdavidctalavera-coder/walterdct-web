@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Received! | WALTERDCT</title>
+    <!-- Prevents search engines from indexing this confirmation page -->
+    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Google Fonts: Cinzel & Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Montserrat:wght@300;400;600&amp;display=swap" rel="stylesheet">
+    <!-- 1. Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 2. Custom stylesheet -->
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="icon" type="image/png" href="../favicon.png">
+</head>
+<body>
+
+    <!-- Unified header -->
+    <header class="cabecera navbar navbar-expand-lg navbar-dark">
+        <div class="cabecera-contenedor">
+            <div class="marca-idioma">
+                <a href="index.html" class="logo">WALTERDCT</a>
+                <a href="../gracias.html" class="btn-idioma" aria-label="Cambiar idioma a español">
+                    <span class="idioma-inactivo">ES</span>
+                    <span class="idioma-separador">|</span>
+                    <span class="idioma-activo">EN</span>
+                </a>
+            </div>
+
+            <button class="navbar-toggler btn-hamburguesa" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Open navigation menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse menu-colapsable" id="menuNavegacion">
+                <div class="menu-contenido">
+                    <nav class="menu-principal">
+                        <ul>
+                            <li><a href="index.html#concept">Concept</a></li>
+                            <li><a href="index.html#programs">Programs</a></li>
+                            <li><a href="index.html#methods">Method</a></li>
+                        </ul>
+                    </nav>
+
+                    <a href="contacto.html" class="btn-acceso">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="gracias-seccion">
+        <section class="gracias-tarjeta">
+            <p class="gracias-etiqueta">REQUEST CONFIRMED</p>
+            <h1>YOU ALREADY TOOK THE HARDEST STEP</h1>
+            <p class="gracias-subtitulo">
+                I'm already working on your plan to help you build your strongest self. I'll reach out via WhatsApp or email within 24 hours.
+            </p>
+
+            <!-- Interactive horizontal battery -->
+            <div class="bateria-bloque" aria-live="polite">
+                <div class="bateria-cuerpo" id="bateriaCuerpo">
+                    <div class="bateria-relleno" id="bateriaRelleno"></div>
+                    <span class="bateria-porcentaje" id="bateriaPorcentaje">0%</span>
+                </div>
+                <p class="bateria-estado" id="bateriaEstado">Receiving your details...</p>
+            </div>
+
+            <!-- Micro-challenge -->
+            <div class="micro-reto">
+                <p class="micro-reto-titulo">YOUR FIRST MICRO-CHALLENGE · 10 SECONDS</p>
+                <p>
+                    While you wait for my message: <strong>sit up tall right now</strong>, drop your shoulders, and drink a glass of water. You just finished your first set.
+                </p>
+            </div>
+
+            <div class="gracias-acciones">
+                <a href="index.html" class="btn-detalles">Back to Home</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Unified footer -->
+    <footer class="pie-pagina">
+        <div class="pie-flex">
+            <p class="pie-marca">WALTERDCT</p>
+            <p>&copy; 2026 WALTERDCT · Madrid &amp; Worldwide. All rights reserved.</p>
+            <a href="index.html" class="volver-arriba">Home</a>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Light battery animation and progressive messages -->
+    <script>
+        const relleno = document.getElementById("bateriaRelleno");
+        const porcentajeTexto = document.getElementById("bateriaPorcentaje");
+        const estadoTexto = document.getElementById("bateriaEstado");
+        const cuerpoBateria = document.getElementById("bateriaCuerpo");
+
+        let progreso = 0;
+
+        const intervalo = setInterval(() => {
+            progreso += 2;
+            relleno.style.width = progreso + "%";
+            porcentajeTexto.textContent = progreso + "%";
+
+            if (progreso === 30) {
+                estadoTexto.textContent = "Warming up and reviewing your goals...";
+            } else if (progreso === 70) {
+                estadoTexto.textContent = "Setting up your onboarding...";
+            } else if (progreso >= 100) {
+                clearInterval(intervalo);
+                estadoTexto.textContent = "100% Charged · Talk to you very soon!";
+                cuerpoBateria.classList.add("cargada");
+            }
+        }, 99);
+    </script>
+</body>
+</html>

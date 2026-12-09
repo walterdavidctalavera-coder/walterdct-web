@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | WALTERDCT Personal Training</title>
+    <meta name="description" content="Get in touch with WALTERDCT for questions about online personal training plans or in-person coaching in Madrid.">
+
+    <!-- Google Fonts: Cinzel & Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Montserrat:wght@300;400;600&amp;display=swap" rel="stylesheet">
+    <!-- 1. Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 2. Custom stylesheet -->
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="icon" type="image/png" href="../favicon.png">
+</head>
+<body>
+
+    <!-- Unified header with language selector and Bootstrap toggler -->
+    <header class="cabecera navbar navbar-expand-lg navbar-dark">
+        <div class="cabecera-contenedor">
+            <div class="marca-idioma">
+                <a href="index.html" class="logo">WALTERDCT</a>
+                <a href="../contacto.html" class="btn-idioma" aria-label="Cambiar idioma a español">
+                    <span class="idioma-inactivo">ES</span>
+                    <span class="idioma-separador">|</span>
+                    <span class="idioma-activo">EN</span>
+                </a>
+            </div>
+
+            <button class="navbar-toggler btn-hamburguesa" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Open navigation menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse menu-colapsable" id="menuNavegacion">
+                <div class="menu-contenido">
+                    <nav class="menu-principal">
+                        <ul>
+                            <li><a href="index.html#concept">Concept</a></li>
+                            <li><a href="index.html#programs">Programs</a></li>
+                            <li><a href="index.html#methods">Method</a></li>
+                        </ul>
+                    </nav>
+
+                    <a href="#formulario-contacto" class="btn-acceso">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="contacto-grid">
+
+        <!-- Back link -->
+        <div class="contacto-volver">
+            <a href="index.html" class="enlace-volver">&larr; Back to home</a>
+        </div>
+
+        <!-- Left column: context and steps -->
+        <section class="contacto-info">
+            <h1>TELL ME YOUR GOAL &amp; LET'S CONNECT</h1>
+            <p class="contacto-intro">
+                Have questions before picking a plan, or looking for in-person training in Madrid? Drop a message here and we'll review your case—no pressure, no commitment.
+            </p>
+
+            <h2 class="contacto-subtitulo-pasos">WHAT HAPPENS NEXT</h2>
+
+            <div class="contacto-pasos">
+                <article class="paso">
+                    <h3>01. Fill out the form</h3>
+                    <p>In under a minute, share your goal and the best way for me to reach you.</p>
+                </article>
+                <article class="paso">
+                    <h3>02. I'll reach out within 24 hours</h3>
+                    <p>We'll connect via WhatsApp or a quick call to answer your questions and find the right plan for you.</p>
+                </article>
+                <article class="paso">
+                    <h3>03. Kick off your plan</h3>
+                    <p>Start online within 24–48 hours, or lock in your first in-person session in Madrid.</p>
+                </article>
+            </div>
+
+            <div class="contacto-directo">
+                <p><strong>ONLINE WORLDWIDE &amp; MADRID</strong> &middot; Direct reply via WhatsApp or email</p>
+            </div>
+        </section>
+
+        <!-- Right column: form connected to Web3Forms -->
+        <section id="formulario-contacto" class="zona-formulario contacto-form-caja">
+            <h2 class="titulo-configurador">SEND YOUR MESSAGE</h2>
+
+            <form action="https://api.web3forms.com/submit" method="POST" autocomplete="on" class="form-reserva">
+                <input type="hidden" name="access_key" value="b2418014-357a-492a-b5cd-edbe4838417d">
+                <input type="hidden" name="from_name" value="WALTERDCT Web (EN)">
+                <input type="hidden" name="subject" value="New Inquiry from Contact Page (EN)">
+                <input type="hidden" name="redirect" value="https://walterdct.com/en/gracias.html">
+                <input type="checkbox" name="botcheck" class="campo-oculto">
+
+                <div class="datos-grid">
+                    <div class="campo-dato">
+                        <label for="contacto-nombre">Full name:</label>
+                        <input type="text" id="contacto-nombre" name="nombre" placeholder="e.g., Alex Morgan" required>
+                    </div>
+
+                    <div class="campo-dato">
+                        <label for="contacto-email">Email address:</label>
+                        <input type="email" id="contacto-email" name="email" placeholder="name@gmail.com" required>
+                    </div>
+
+                    <div class="campo-dato campo-ancho">
+                        <label for="contacto-telefono">Phone / WhatsApp:</label>
+                        <input type="tel" id="contacto-telefono" name="telefono" placeholder="e.g., +1 (555) 000-0000" required>
+                    </div>
+
+                    <div class="campo-dato campo-ancho">
+                        <label for="contacto-motivo">How can I help you?</label>
+                        <select id="contacto-motivo" name="motivo" required>
+                            <option value="" disabled selected>Choose an option</option>
+                            <option value="online_coaching">Online personal training</option>
+                            <option value="in_person_madrid">In-person training in Madrid</option>
+                            <option value="lose_fat">Lose fat &amp; get leaner</option>
+                            <option value="build_strength_muscle">Build strength or muscle</option>
+                            <option value="calisthenics_running">Calisthenics or Running</option>
+                            <option value="get_back_in_shape">Get back in shape &amp; stay consistent</option>
+                            <option value="just_a_question">I just have a question</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-dato campo-ancho">
+                        <label for="contacto-mensaje">Tell me about your goals (optional):</label>
+                        <textarea id="contacto-mensaje" name="mensaje" rows="4" placeholder="Rough schedule, training experience, or any questions you have..."></textarea>
+                        <p class="ayuda-campo">If you mention any injury or discomfort, it is used strictly to tailor your training safely.</p>
+                    </div>
+                </div>
+
+                <div class="campo-check">
+                    <input type="checkbox" id="contacto-privacidad" name="acepta_privacidad" value="yes" required>
+                    <label for="contacto-privacidad">I agree that WALTERDCT may use my details to reply to this inquiry and, if I mention any physical discomfort, solely to guide my training safely.</label>
+                </div>
+
+                <button type="submit" class="btn-enviar-contacto">SEND MESSAGE</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Unified footer -->
+    <footer class="pie-pagina">
+        <div class="pie-flex">
+            <p class="pie-marca">WALTERDCT</p>
+            <p>&copy; 2026 WalterDCT · Madrid &amp; Worldwide. All rights reserved.</p>
+            <a href="#" class="volver-arriba">&uarr; Back to top</a>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

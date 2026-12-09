@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Train Pro Plan ($25/mo) | WALTERDCT</title>
+    <meta name="description" content="Train Pro personal training plan for $25/mo with WALTERDCT. Includes biomechanical assessment, custom programming, and 1 live 1-on-1 session per week. Capped at 7 clients.">
+
+    <!-- Google Fonts: Cinzel & Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Montserrat:wght@300;400;600&amp;display=swap" rel="stylesheet">
+    <!-- 1. Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 2. Custom stylesheet -->
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="icon" type="image/png" href="../favicon.png">
+</head>
+<body>
+
+    <header class="cabecera navbar navbar-expand-lg navbar-dark">
+        <div class="cabecera-contenedor">
+            <div class="marca-idioma">
+                <a href="index.html" class="logo">WALTERDCT</a>
+                <a href="../entrena-pro.html" class="btn-idioma" aria-label="Cambiar idioma a español">
+                    <span class="idioma-inactivo">ES</span>
+                    <span class="idioma-separador">|</span>
+                    <span class="idioma-activo">EN</span>
+                </a>
+            </div>
+
+            <button class="navbar-toggler btn-hamburguesa" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Open navigation menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse menu-colapsable" id="menuNavegacion">
+                <div class="menu-contenido">
+                    <nav class="menu-principal">
+                        <ul>
+                            <li><a href="index.html#concept">Concept</a></li>
+                            <li><a href="index.html#programs">Programs</a></li>
+                            <li><a href="index.html#methods">Method</a></li>
+                        </ul>
+                    </nav>
+
+                    <a href="contacto.html" class="btn-acceso">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main>
+        <div class="detalle-grid">
+            <div class="zona-volver">
+                <a href="index.html#programs" class="enlace-volver">&larr; Back to all plans</a>
+            </div>
+
+            <aside class="zona-galeria">
+                <figure class="foto-detalle">
+                    <img src="../img/detalle-tableta.jpg" alt="Weekly tracking and form adjustments in the Train Pro plan">
+                    <figcaption>Close guidance and real-time technique feedback every week.</figcaption>
+                </figure>
+
+                <figure class="foto-detalle">
+                    <img src="../img/detalle-mancuerna.jpg" alt="Custom 1-on-1 personal training session with WALTERDCT">
+                    <figcaption>1 live 1-on-1 session per week built around your schedule.</figcaption>
+                </figure>
+            </aside>
+
+            <section class="zona-ficha">
+                <h1>TRAIN PRO PLAN</h1>
+                <p class="precio-servicio">$25 / mo · Capped at 7 active clients</p>
+                <p class="descripcion-servicio">
+                    The ideal balance between independence and hands-on coaching. On top of your custom training plan,
+                    we train together 1-on-1 every week to dial in your form, adjust loads, and keep you progressing.
+                </p>
+
+                <h2>WHAT'S INCLUDED:</h2>
+                <ul class="lista-incluye">
+                    <li>Everything included in the Train Easy plan</li>
+                    <li>1 live 1-on-1 session any day of the week</li>
+                    <li>Real-time form correction &amp; weekly adjustments</li>
+                    <li>Strictly capped at 7 active clients</li>
+                </ul>
+            </section>
+
+            <section id="formulario-reserva" class="zona-formulario">
+                <h2 class="titulo-configurador">CLAIM YOUR PRO SPOT</h2>
+
+                <form action="https://api.web3forms.com/submit" method="POST" autocomplete="on" class="form-reserva">
+                    <input type="hidden" name="access_key" value="b2418014-357a-492a-b5cd-edbe4838417d">
+                    <input type="hidden" name="from_name" value="WALTERDCT Web (EN)">
+                    <input type="hidden" name="subject" value="New Request: Train Pro Plan ($25/mo)">
+                    <input type="hidden" name="plan_elegido" value="Train Pro - $25/mo">
+                    <input type="hidden" name="redirect" value="https://buy.stripe.com/14A9AUfzJe9va9j3cfdAk07">
+                    <input type="checkbox" name="botcheck" class="campo-oculto">
+
+                    <!-- Step 1: 1-on-1 session format -->
+                    <fieldset class="grupo-config">
+                        <legend>1. HOW DO YOU PREFER YOUR WEEKLY 1-ON-1 SESSION?</legend>
+                        <div class="opciones-flex">
+                            <div class="opcion-radio">
+                                <input type="radio" id="pro-online" name="modalidad_sesion" value="online_video_call" checked>
+                                <label for="pro-online">Online (live video call)</label>
+                            </div>
+                            <div class="opcion-radio">
+                                <input type="radio" id="pro-presencial" name="modalidad_sesion" value="in_person_madrid">
+                                <label for="pro-presencial">In-person in Madrid</label>
+                            </div>
+                            <div class="opcion-radio">
+                                <input type="radio" id="pro-hibrido" name="modalidad_sesion" value="hybrid">
+                                <label for="pro-hibrido">Mix of both depending on the week</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Step 2: preferred time slot -->
+                    <fieldset class="grupo-config">
+                        <legend>2. WHAT TIME SLOT WORKS BEST FOR YOU?</legend>
+                        <div class="selector-botones">
+                            <input type="radio" id="franja-tarde" name="franja_horaria" value="weekday_evenings" checked>
+                            <label for="franja-tarde">Weekday evenings (Mon–Fri)</label>
+
+                            <input type="radio" id="franja-finde-m" name="franja_horaria" value="weekend_mornings">
+                            <label for="franja-finde-m">Weekend mornings</label>
+
+                            <input type="radio" id="franja-finde-t" name="franja_horaria" value="weekend_afternoons">
+                            <label for="franja-finde-t">Weekend afternoons</label>
+
+                            <input type="radio" id="franja-flex" name="franja_horaria" value="flexible_schedule">
+                            <label for="franja-flex">Flexible schedule</label>
+                        </div>
+                    </fieldset>
+
+                    <!-- Step 3: contact details -->
+                    <fieldset class="grupo-config">
+                        <legend>3. YOUR DETAILS TO LOCK IN YOUR SPOT:</legend>
+                        <div class="datos-grid">
+                            <div class="campo-dato">
+                                <label for="pro-nombre">Full name:</label>
+                                <input type="text" id="pro-nombre" name="cliente_nombre" placeholder="e.g., Jordan Taylor" required>
+                            </div>
+                            <div class="campo-dato">
+                                <label for="pro-email">Email address:</label>
+                                <input type="email" id="pro-email" name="cliente_email" placeholder="name@gmail.com" required>
+                            </div>
+                            <div class="campo-dato campo-ancho">
+                                <label for="pro-telefono">WhatsApp / Phone number (to schedule your first session):</label>
+                                <input type="tel" id="pro-telefono" name="cliente_telefono" placeholder="e.g., +1 (555) 000-0000" required>
+                            </div>
+                        </div>
+
+                        <div class="campo-check">
+                            <input type="checkbox" id="pro-privacidad" name="acepta_privacidad" value="yes" required>
+                            <label for="pro-privacidad">I agree that WALTERDCT may use my details to contact me and manage my spot.</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="barra-total-flex">
+                        <p class="texto-total">TOTAL: <strong>$25 / mo</strong></p>
+                        <button type="submit" class="btn-reservar">CLAIM MY PRO SPOT</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+
+        <section class="zona-faq">
+            <h2>FREQUENTLY ASKED QUESTIONS</h2>
+
+            <div class="faq-acordeon">
+                <details class="faq-item">
+                    <summary>Why is the Pro plan capped at 7 clients?</summary>
+                    <p>To ensure real, focused attention in every 1-on-1 session and review your progress week by week without overcrowded schedules or diluted coaching quality.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How do we pick the day for my weekly 1-on-1 session?</summary>
+                    <p>You can book it any day of the week based on your availability. If something comes up, we can reschedule with at least 12 hours' notice.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Can the 1-on-1 session be online or in person?</summary>
+                    <p>Yes. We can run it over live video call from anywhere in the world, or in person in Madrid (park, gym, or home, depending on what works best).</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Is there any contract or sign-up fee?</summary>
+                    <p>None. It is a $25 monthly subscription that you can pause or cancel before your next billing cycle with zero penalties.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What happens right after I submit my request?</summary>
+                    <p>You will be redirected straight to Stripe's secure checkout to lock in your spot. Within 24 hours I will reach out via WhatsApp or email to schedule your baseline assessment session.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <!-- Unified footer -->
+    <footer class="pie-pagina">
+        <div class="pie-flex">
+            <p class="pie-marca">WALTERDCT</p>
+            <p>&copy; 2026 WalterDCT · Madrid &amp; Worldwide. All rights reserved.</p>
+            <a href="#" class="volver-arriba">&uarr; Back to top</a>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Form submission via fetch + Stripe redirect -->
+    <script>
+        const formulario = document.querySelector('.form-reserva');
+
+        formulario.addEventListener('submit', async function (e) {
+            e.preventDefault();
+
+            const boton = formulario.querySelector('.btn-reservar');
+            const textoOriginal = boton.textContent;
+            const urlStripe = formulario.querySelector('input[name="redirect"]').value;
+
+            boton.disabled = true;
+            boton.textContent = 'PROCESSING...';
+
+            try {
+                const respuesta = await fetch(formulario.action, {
+                    method: 'POST',
+                    body: new FormData(formulario)
+                });
+
+                if (respuesta.ok) {
+                    window.location.href = urlStripe;
+                } else {
+                    alert('There was an error submitting the form. Please try again.');
+                    boton.disabled = false;
+                    boton.textContent = textoOriginal;
+                }
+            } catch (error) {
+                alert('Connection error. Please check your internet and try again.');
+                boton.disabled = false;
+                boton.textContent = textoOriginal;
+            }
+        });
+    </script>
+</body>
+</html>

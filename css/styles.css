@@ -127,6 +127,43 @@ a {
 .btn-acceso:hover {
     background-color: #85182f;
 }
+.marca-idioma {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-idioma {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    background-color: #631122;
+    color: #f2f0eb;
+    border: 1px solid #f2f0eb;
+    border-radius: 6px;
+    font-size: 0.68rem;
+    letter-spacing: 0.8px;
+    line-height: 1.2;
+    white-space: nowrap;
+    transition: background-color 0.3s;
+}
+
+.btn-idioma:hover {
+    background-color: #85182f;
+    color: #f2f0eb;
+}
+
+.btn-idioma .idioma-activo {
+    font-weight: 700;
+}
+
+.btn-idioma .idioma-separador,
+.btn-idioma .idioma-inactivo {
+    font-weight: 400;
+    opacity: 0.65;
+}
+
 
 /* --- Pie de página compartido --- */
 .pie-pagina {
@@ -1252,6 +1289,15 @@ a {
     .cabecera {
         padding: 16px 32px;
     }
+        .marca-idioma {
+        gap: 14px;
+    }
+
+    .btn-idioma {
+        padding: 5px 10px;
+        font-size: 0.74rem;
+    }
+
 
     .pie-flex {
         flex-direction: row;
