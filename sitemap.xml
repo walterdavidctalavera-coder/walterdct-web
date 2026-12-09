@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Portada (ES / EN) -->
+  <url>
+    <loc>https://walterdct.com/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://walterdct.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walterdct.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walterdct.com/"/>
+  </url>
+  <url>
+    <loc>https://walterdct.com/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://walterdct.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walterdct.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walterdct.com/"/>
+  </url>
+
+  <!-- Plan Entrena Fácil / Train Easy -->
+  <url>
+    <loc>https://walterdct.com/entrena-facil</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://walterdct.com/entrena-facil"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walterdct.com/en/entrena-facil"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walterdct.com/entrena-facil"/>
+  </url>
+  <url>
+    <loc>https://walterdct.com/en/entrena-facil</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://walterdct.com/entrena-facil"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walterdct.com/en/entrena-facil"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walterdct.com/entrena-facil"/>
+  </url>
+
+  <!-- Plan Entrena Pro / Train Pro -->
+  <url>
+    <loc>https://walterdct.com/entrena-pro</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://walterdct.com/entrena-pro"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walterdct.com/en/entrena-pro"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walterdct.com/entrena-pro"/>
+  </url>
+  <url>
+    <loc>https://walterdct.com/en/entrena-pro</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://walterdct.com/entrena-pro"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walterdct.com/en/entrena-pro"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walterdct.com/entrena-pro"/>
+  </url>
+
+  <!-- Plan Entrena Élite / Train Elite -->
+  <url>
+    <loc>https://walterdct.com/entrena-elite</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://walterdct.com/entrena-elite"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walterdct.com/en/entrena-elite"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walterdct.com/entrena-elite"/>
+  </url>
+  <url>
+    <loc>https://walterdct.com/en/entrena-elite</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://walterdct.com/entrena-elite"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walterdct.com/en/entrena-elite"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walterdct.com/entrena-elite"/>
+  </url>
+
+  <!-- Contacto / Contact -->
+  <url>
+    <loc>https://walterdct.com/contacto</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://walterdct.com/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walterdct.com/en/contacto"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walterdct.com/contacto"/>
+  </url>
+  <url>
+    <loc>https://walterdct.com/en/contacto</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://walterdct.com/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://walterdct.com/en/contacto"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://walterdct.com/contacto"/>
+  </url>
+
+</urlset>
