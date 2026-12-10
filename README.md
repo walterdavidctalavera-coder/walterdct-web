@@ -63,4 +63,5 @@ walterdct-web/
 ├── CNAME                   # Custom domain config for GitHub Pages
 ├── robots.txt              # Crawler directives
 ├── sitemap.xml             # Bilingual XML sitemap
-└── favicon.png
+└── favicon-walterdct.png
+
